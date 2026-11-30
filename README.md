@@ -34,5 +34,33 @@ This project examines the factors associated with Airbnb listing prices and popu
 ## Tools
 Python (Jupyter Notebook / Google Colab), pandas, NumPy, Matplotlib, Seaborn, scikit-learn, Folium, GitHub
 
+## Popularity Prediction Analysis
+
+A Random Forest Regression model was developed to predict Airbnb listing popularity using monthly review rates (`reviews_per_month`).
+
+### Model Performance
+
+| Model | MAE | RMSE | R² |
+|---|---:|---:|---:|
+| Median Baseline | 1.031 | 1.766 | -0.223 |
+| Random Forest | 0.794 | 1.240 | 0.397 |
+
+The Random Forest model outperformed the median baseline across all three evaluation metrics.
+
+### Important Predictive Features
+
+The five most influential features were:
+1. Availability throughout the year (0.3071)
+2. Minimum nights (0.1743)
+3. Longitude (0.1403)
+4. Latitude (0.1281)
+5. Price (0.1051)
+
+Together, these features account for approximately 85.5% of the model's feature importance.
+
+### Model Limitations
+
+The model explains approximately 39.7% of the variation in monthly review rates. Predictions are less accurate for listings with higher review rates. Monthly reviews are used as a proxy for popularity and do not directly measure bookings or occupancy.
+
 ## Status
 In progress. Scripts and notebooks will be added to this repository as the work is completed.
